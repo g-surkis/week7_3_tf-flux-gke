@@ -47,6 +47,7 @@ module "github_repository" {
   repository_name          = var.FLUX_GITHUB_REPO
   public_key_openssh       = module.tls_private_key.public_key_openssh
   public_key_openssh_title = "flux"
+  repository_visibility = "public"
 }
 
 module "flux_bootstrap" {
